@@ -1,7 +1,7 @@
 csdn:
   api:
     categories: Java场景面试宝典
-    cookie: ${CSDN_API_COOKIE:dc_sid=4f39db19db5填写你的cookie d=11_1742793553664.859940; c_first_ref=default; c_first_page=https%3A//editor.csdn.net/md/%3Fnot_checkout%3D1%26userType%3D0%26spm%3D1011.2648.3001.9829; c_dsid=11_1742793553665.665235; c_segment=14; loginbox_strategy=%7B%22taskId%22%3A349%2C%22abCheckTime%22%3A1742793553990%2C%22version%22%3A%22exp11%22%7D; SESSION=ccc78ccb-de15-44ab-91f2-b2d00c2f3bc2; Hm_lvt_6bcd52f51e9b3dce32bec4a3997715ac=1742793554; HMACCOUNT=D3F21FD70412F10D; creative_btn_mp=1; hide_login=1; UserName=weixin_46755643; UserInfo=a5fd907efac34d68b004a0379558af09; UserToken=a5fd907efac34d68b004a0379558af09; UserNick=%E5%B0%8F%E5%82%85%E5%93%A5%E7%9A%84%E7%A0%81%E4%BB%94; AU=1C3; UN=weixin_46755643; BT=1742793567470; p_uid=U010000; csdn_newcert_weixin_46755643=1; creativeSetApiNew=%7B%22toolbarImg%22%3A%22https%3A//img-home.csdnimg.cn/images/20231011044944.png%22%2C%22publishSuccessImg%22%3A%22https%3A//img-home.csdnimg.cn/images/20240229024608.png%22%2C%22articleNum%22%3A0%2C%22type%22%3A0%2C%22oldUser%22%3Afalse%2C%22useSeven%22%3Atrue%2C%22oldFullVersion%22%3Afalse%2C%22userName%22%3A%22weixin_46755643%22%7D; c_page_id=default; _clck=v0bde0%7C2%7Cfuh%7C0%7C1909; _clsk=1uer2f6%7C1742793628405%7C1%7C0%7Cw.clarity.ms%2Fcollect; __gads=ID=197e0e0e1df8b355:T=1742793628:RT=1742793628:S=ALNI_MZo-ICXVKtTuru1eWKmPwbg3iFBEA; __gpi=UID=0000107082bfa689:T=1742793628:RT=1742793628:S=ALNI_MZo_6EqfVmGZhBBxv_U6kDuuAdBlw; __eoi=ID=c492eef37ae294b0:T=1742793628:RT=1742793628:S=AA-AfjYXHpnUExkGioah07nXY2Ar; FCNEC=%5B%5B%22AKsRol-sUSV75OeG9zcvrFfuHb1yXHx-Ci3fbXucnvqgLdCKtzceyQ3mniDL3FEHCWK5rjyz-lBSGGQKyLh98QioO4NmCYZxmV95edZOk8TxSuORPwiMmdv9ulw2hjxrLGWNhlAPN73cJiplTNBmBUtSv07sf8m6bg%3D%3D%22%5D%5D; c_pref=https%3A//editor.csdn.net/; c_ref=https%3A//mp.csdn.net/mp_blog/creation/success/146473915; log_Id_pv=12; Hm_lpvt_6bcd52f51e9b3dce32bec4a3997715ac=1742793721; dc_tos=stm48s; log_Id_view=325; log_Id_click=22}
+    cookie: uuid_tt_dd=10_37460597350-1744844879196-503302; fid=20_62169880674-1744844879383-403592; c_first_ref=default; c_first_page=https%3A//www.csdn.net/; c_segment=6; dc_sid=f10c7d1fd119eb1bf959a585479b0857; c_ab_test=1; Hm_lvt_6bcd52f51e9b3dce32bec4a3997715ac=1744844880; HMACCOUNT=E7518BE6E90847F7; loginbox_strategy=%7B%22taskId%22%3A349%2C%22abCheckTime%22%3A1744844880595%2C%22version%22%3A%22exp11%22%7D; SESSION=beb961db-b099-4263-8cde-5f48147381d7; UserName=weixin_46755643; UserInfo=65db8867619a4646b9ae059b8446c725; UserToken=65db8867619a4646b9ae059b8446c725; UserNick=%E5%B0%8F%E5%82%85%E5%93%A5%E7%9A%84%E7%A0%81%E4%BB%94; AU=1C3; UN=weixin_46755643; BT=1744844895726; p_uid=U010000; csdn_newcert_weixin_46755643=1; c_pref=https%3A//mpbeta.csdn.net/; c_ref=https%3A//www.csdn.net/; dc_session_id=10_1745131415797.140449; c_dsid=11_1745131415934.929779; c_page_id=default; log_Id_pv=1; Hm_lpvt_6bcd52f51e9b3dce32bec4a3997715ac=1745131418; creativeSetApiNew=%7B%22toolbarImg%22%3A%22https%3A//img-home.csdnimg.cn/images/20231011044944.png%22%2C%22publishSuccessImg%22%3A%22https%3A//img-home.csdnimg.cn/images/20240229024608.png%22%2C%22articleNum%22%3A0%2C%22type%22%3A0%2C%22oldUser%22%3Afalse%2C%22useSeven%22%3Atrue%2C%22oldFullVersion%22%3Afalse%2C%22userName%22%3A%22weixin_46755643%22%7D; log_Id_view=22; dc_tos=sv0810
 
 spring:
   application:
@@ -15,15 +15,18 @@ spring:
 
   main:
     banner-mode: off
-    web-application-type: none
+# stdio 模式打开，sse 模式，注释掉。
+#    web-application-type: none
 
 logging:
-  pattern:
-    console:
+# stdio 模式打开，sse 模式，注释掉。
+#  pattern:
+#    console:
   file:
     name: data/log/${spring.application.name}.log
 
 server:
+  port: 7101
   servlet:
     encoding:
       charset: UTF-8
