@@ -26,7 +26,7 @@ logging:
     name: data/log/${spring.application.name}.log
 
 server:
-  port: 7101
+  port: 8101
   servlet:
     encoding:
       charset: UTF-8

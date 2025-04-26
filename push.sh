@@ -9,7 +9,7 @@ set -e
 ALIYUN_REGISTRY="registry.cn-hangzhou.aliyuncs.com"
 NAMESPACE="fuzhengwei"
 IMAGE_NAME="mcp-server-csdn-app"
-IMAGE_TAG="1.0"
+IMAGE_TAG="1.2"
 
 # 读取本地配置文件
 if [ -f ".local-config" ]; then
